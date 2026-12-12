@@ -1,0 +1,7 @@
+name = "C3cKatzTao"
+version = "1.0.0"
+defaultTargets = ["C3cKatzTao"]
+
+[[lean_lib]]
+name = "C3cKatzTao"
+moreLeanArgs = ["-DwarningAsError=true"]

@@ -1,0 +1,6 @@
+import C3cKatzTao.Core
+import C3cKatzTao.NonShannonDecomposition
+import C3cKatzTao.FiveSlopeDFZ77
+import C3cKatzTao.FourSlopeExact
+import C3cKatzTao.Barrier40Data
+import C3cKatzTao.SinglePageBarrier40

@@ -1,0 +1,29 @@
+{
+  "format": "c3c-fiber-1",
+  "group": "abelian",
+  "coordinates": ["x", "y", "w", "z"],
+  "tree": [["base", "xy"], ["iid_given", "xy", "wz", "x"]],
+  "forms": {"x": [1, 0, 0, 0], "y": [0, 1, 0, 0], "w": [0, 0, 1, 0], "z": [0, 0, 0, 1], "s": [1, 1, 0, 0], "u": [0, 0, 1, 1], "a": [1, 2, 0, 0], "t": [0, 0, 1, 2], "d": [1, -1, 0, 0], "k": [0, 1, -1, -2]},
+  "rows": [
+    [1, "sub", "y", "t"],
+    [1, "sub", "s", "u"],
+    [1, "sub", "ytk", "suk"],
+    [1, "sub", "k", "z"],
+    [1, "sub", "kzd", "dx"],
+    [3, "mono", "xyd", "d"],
+    [2, "ci", "xy", "wz", "x"],
+    [1, "swap", "y", "z"],
+    [1, "swap", "s", "u"],
+    [1, "swap", "a", "t"],
+    [2, "swap", "wz", "xy"],
+    [1, "fd", "yt", "ytk", ["k=y-t"], []],
+    [1, "fd", "su", "suk", ["k=s-2u-R"], []],
+    [1, "fd", "ytsuk", "xywz", ["x=s-y", "w=x-R", "z=u-w"], ["t=w+2z", "s=x+y", "u=w+z", "k=y-t"]],
+    [1, "fd", "kz", "kzd", ["d=-k-2z+R"], []],
+    [1, "fd", "xy", "dx", ["d=x-y"], ["y=x-d"]],
+    [1, "fd", "kzdx", "xywz", ["y=x-d", "w=x-R"], ["d=x-y", "k=y-w-2z"]],
+    [3, "fd", "xy", "xyd", ["d=x-y"], []]
+  ],
+  "target": {"x": 2, "y": 2, "s": 2, "a": 1, "d": -4},
+  "ratio": [7, 4]
+}
